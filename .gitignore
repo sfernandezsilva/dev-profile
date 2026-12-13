@@ -1,0 +1,15 @@
+# Borradores e instrucciones locales
+specs/
+
+# Documentos personales y entorno local
+*.pdf
+*.docx
+.env
+.env.*
+
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
